@@ -23,7 +23,7 @@ pip install kalshi-trading-mcp
 Or install from source:
 
 ```bash
-git clone https://github.com/alexmazza/kalshi-trading-mcp.git
+git clone https://github.com/alexandermazza/kalshi-trading-mcp.git
 cd kalshi-trading-mcp
 pip install -e .
 ```

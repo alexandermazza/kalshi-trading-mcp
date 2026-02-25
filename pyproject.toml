@@ -38,9 +38,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/alexmazza/kalshi-trading-mcp"
-Repository = "https://github.com/alexmazza/kalshi-trading-mcp"
-Issues = "https://github.com/alexmazza/kalshi-trading-mcp/issues"
+Homepage = "https://github.com/alexandermazza/kalshi-trading-mcp"
+Repository = "https://github.com/alexandermazza/kalshi-trading-mcp"
+Issues = "https://github.com/alexandermazza/kalshi-trading-mcp/issues"
 
 [project.scripts]
 kalshi-mcp = "kalshi_trading_mcp.__main__:main"
