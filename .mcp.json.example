@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "kalshi": {
+      "command": "kalshi-mcp",
+      "args": [],
+      "env": {
+        "KALSHI_API_KEY_ID": "your-api-key-id",
+        "KALSHI_PRIVATE_KEY_PATH": "/path/to/key.pem",
+        "KALSHI_ENV": "demo"
+      }
+    }
+  }
+}
